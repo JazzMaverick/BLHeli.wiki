@@ -28,7 +28,6 @@ Rev16.72
 3. Fix dshot decoder INT0 wrapped issue (dshot packet loss potentially).
 
 a. Add 10us waiting to start tlm because FC needs more time than BB2 to switch lines.
-
 b. Dshot is a RZ signal needs double bandwidth than a NRZ format. Timming is critical especially there is a '0' following '1'. We found that if a dshot packet is dropped because of bad bit time, then a tlm packet is missing. This version try to make response time of INT0 faster. Add addjust bit time tolerance. I found no packet loss but still very few checksum error. More error could be found by mass test data although bit time issus is improved. I think a hardware serial communication is preferred.
 
 https://www.rcgroups.com/forums/showpost.php?p=43349291&postcount=5355
