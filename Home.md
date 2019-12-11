@@ -1,6 +1,6 @@
 Rev16.71                               (by JazzMac)
 1. Add Reversed Dshot 300/600				
-2. Add Dshot tlm400/800, tlm always after a reversed dshot, no command to start/stop tlm
+2. Add Dshot tlm375/750, tlm always after a reversed dshot, no command to start/stop tlm
 3. Rremove other protocols
 
 I added the dshot telemetry function to rev16.7 and revise it to 16.71. This is a tested but still preliminary version.
