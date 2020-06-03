@@ -14,6 +14,7 @@ b. Add ESC Feedforward. Acceleration and brake can be tuned by "PPM Min Throttle
 Since motor response becomes fast, much lower BF FF is required.
 
 
+
 **Rev16.8, compares to 16.7**
 
 a. Add Reversed Dshot and telemetry 150/300/600
