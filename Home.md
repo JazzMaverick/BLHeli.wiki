@@ -1,4 +1,37 @@
-Rev16.71                               (by JazzMac)
+**BLHeli_M - Maverick version**
+
+Based on BLHeli_S, but many features are not accepted by BLHeli_S thread. So now it is a new project BLM and a new RCG thread.
+
+[BLM RCG](https://www.rcgroups.com/forums/showpost.php?p=44661781&postcount=1)
+
+
+**Rev16.9**
+
+a. Keep only PWM 96Khz for all small and large motors.
+
+b. Add ESC Feedforward. Acceleration and brake can be tuned by "PPM Min Throttle" in flash memory.
+
+Since motor response becomes fast, much lower BF FF is required.
+
+
+**Rev16.8, compares to 16.7**
+
+a. Add Reversed Dshot and telemetry 150/300/600
+
+b. Rremove other protocols
+
+c. Add PWM 48k/96k modes
+
+d. Add delta-sigma DAC for 2048 PWM steps
+
+e. Add PWM alignment (Sync-PWM)
+
+f. Move dshot processes to main loop for better efficiency
+
+g. Remove support for deadtime=0
+
+
+**Rev16.71**
 1. Add Reversed Dshot 300/600				
 2. Add Dshot tlm375/750, tlm always after a reversed dshot, no command to start/stop tlm
 3. Rremove other protocols
@@ -22,7 +55,7 @@ Thanks Ian444 for the motor noise plots and also test flights with good results.
 https://www.rcgroups.com/forums/showpost.php?p=43275163&postcount=5269
 https://www.rcgroups.com/forums/showpost.php?p=43321381&postcount=5338
 
-Rev16.72
+**Rev16.72**
 1. Change timming to tlm375/750
 2. Modify delay between dshot/tlm to 30us to meet spec.
 3. Fix dshot decoder INT0 wrapped issue (dshot packet loss potentially).
